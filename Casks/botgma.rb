@@ -1,9 +1,9 @@
 cask "botgma" do
   arch arm: "aarch64", intel: "x64"
 
-  version "0.1.0"
-  sha256 arm:   "f466c3ee08f735e1f8db5266f9b64290ac8fd1b951541388f84497645e0cd090",
-         intel: "fdd358dc77e91bb3668424144ded2a2786fecd3fa6d654a285a910de9b4386cb"
+  version "0.2.0"
+  sha256 arm:   "b8eb89a10b5336f35112811a799ce16143df52d987a8149c513035f6764ce46d",
+         intel: "b603f0a606fedfc2af5c497cdf6a58ad8fb003ca0b9086f6c36de3e0aa6e318e"
 
   url "https://github.com/lucaslaplanche/homebrew-tap/releases/download/botgma-v#{version}/Botgma_#{version}_#{arch}.dmg"
   name "Botgma"
