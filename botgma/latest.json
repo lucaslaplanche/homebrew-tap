@@ -1,0 +1,19 @@
+{
+  "version": "0.1.0",
+  "notes": "First release.\n\n### Added\n\n- Maquette engine driven by AI agents through an MCP server: frames, auto-layout, components\n  with variants and props, instances, variables with light / dark modes, text styles.\n- Standard pages (Components, Design system, Icons, Mobile / Tablet / Desktop), component\n  states, `audit` and a `reorganize` command that keeps every layer.\n- Botgma desktop app (Tauri v2): live view of the maquettes, layer selection, annotations for\n  the agent, agent activity, light / dark switch, \u2318K search and presentation mode.\n- Export as PNG, vector PDF or SVG; design tokens to Tailwind v4 / v3, CSS variables or W3C\n  JSON.\n- Figma import from a `.fig` file or a Figma URL.\n- Skills for agents: `botgma`, `botgma-design-system`, `botgma-figma`, `botgma-handoff`,\n  `botgma-reorganize`.\n- Install with Homebrew (`brew install --cask lucaslaplanche/tap/botgma`) and in-app updates\n  signed with the release key.\n- `botgma --version`.",
+  "pub_date": "2026-11-27T12:42:06Z",
+  "platforms": {
+    "darwin-aarch64": {
+      "signature": "dW50cnVzdGVkIGNvbW1lbnQ6IHNpZ25hdHVyZSBmcm9tIHRhdXJpIHNlY3JldCBrZXkKUlVRNklEeG5XaG1iV0NScFVtNE9EamV1eEVqeThmSGdzbjJPSzNWazZJM0srVFFqZnhxM1BvaFpkbjR6enUvSlhVeU9uaTR1bEJtSUdza3orZWdnTUtjMGlFY3l3STFYYUFVPQp0cnVzdGVkIGNvbW1lbnQ6IHRpbWVzdGFtcDoxNzk1NzgzMTI3CWZpbGU6Qm90Z21hLmFwcC50YXIuZ3oJdmVyc2lvbjowLjEuMAoxY2t6TUV2ZmFZVUtwemZzdEVwNDJOMXZpWmtqKzJzc0xYTXMvUnhYeGRCSzkyYzZwUnFBaXBqT1hia0xzVWExbFRWOWhPV3Q2TktOQU4xUUVLd3RDQT09Cg==",
+      "url": "https://github.com/lucaslaplanche/homebrew-tap/releases/download/botgma-v0.1.0/Botgma_darwin-aarch64.app.tar.gz"
+    },
+    "darwin-x86_64": {
+      "signature": "dW50cnVzdGVkIGNvbW1lbnQ6IHNpZ25hdHVyZSBmcm9tIHRhdXJpIHNlY3JldCBrZXkKUlVRNklEeG5XaG1iV0RiTHpuWEZ2WlJzMTZkNUhnYXg0c3ZKODg4OVY0U0ZyTjZkVW9NZVZ2cnpQYjJNQ05nRjQxUW1IcUN2L0lFZzRXNTZpb3FzQnZzNGp0OUZHbU9lZlFNPQp0cnVzdGVkIGNvbW1lbnQ6IHRpbWVzdGFtcDoxNzk1NzgzMTQwCWZpbGU6Qm90Z21hLmFwcC50YXIuZ3oJdmVyc2lvbjowLjEuMApsZUtyVFZKZW1iejFtbnU1UXZzYXVqbTJGTTlQOWRYS3JDaUV5OXQrbkZ4MmlMRFRvVU5kUHZFTnExamlSNGlmemxQdjJiZFpWaWQwZVh3UlEvMHZBdz09Cg==",
+      "url": "https://github.com/lucaslaplanche/homebrew-tap/releases/download/botgma-v0.1.0/Botgma_darwin-x86_64.app.tar.gz"
+    },
+    "linux-x86_64": {
+      "signature": "dW50cnVzdGVkIGNvbW1lbnQ6IHNpZ25hdHVyZSBmcm9tIHRhdXJpIHNlY3JldCBrZXkKUlVRNklEeG5XaG1iV0g2TmR4dzVGdm8xNDJCenVkNlQ5TlNaTWVlcXpCVWFZN3hQUEFzMEV0ME9kMjg2cllIa1ppTjRaWWYzWC8zZHF0MjVUL3BLVjZjZmllUVdVTjJMV3djPQp0cnVzdGVkIGNvbW1lbnQ6IHRpbWVzdGFtcDoxNzk1NzgzMzA3CWZpbGU6Qm90Z21hXzAuMS4wX2FtZDY0LkFwcEltYWdlCXZlcnNpb246MC4xLjAKMzZoT3hKUC9nZ2N3QjFTL0xBR2o4aVRKZXVtcXpPcUdoamgzREVpNzJOSnVjTGc0b1l1NzFMaWpESWtyNDBRU0Eyd0tGYk1aWkpieE8rbEpHckxDQVE9PQo=",
+      "url": "https://github.com/lucaslaplanche/homebrew-tap/releases/download/botgma-v0.1.0/Botgma_linux-x86_64.AppImage"
+    }
+  }
+}
