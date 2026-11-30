@@ -1,17 +1,15 @@
 cask "botgma" do
-  arch arm: "aarch64", intel: "x64"
+  version "0.4.0"
+  sha256 "1c528df510c862b618acc3063d51056909df7b89960b58eaa5b85f2ee94dcb18"
 
-  version "0.3.0"
-  sha256 arm:   "c050f7ca5bec0f4204fd7ecd6c9211eb7b017f5907533738239a8b145cded25a",
-         intel: "d2f4fade9cd68e0c626fce9b0eff07fa83e3a467d1c0116fb553c063438d67c1"
-
-  url "https://github.com/lucaslaplanche/homebrew-tap/releases/download/botgma-v#{version}/Botgma_#{version}_#{arch}.dmg"
+  url "https://github.com/lucaslaplanche/homebrew-tap/releases/download/botgma-v#{version}/Botgma_#{version}_aarch64.dmg"
   name "Botgma"
   desc "Local Figma-like design tool driven by AI agents through MCP"
   homepage "https://github.com/lucaslaplanche/homebrew-tap"
 
   auto_updates true
-  depends_on :macos
+  depends_on arch: :arm64
+  depends_on macos: ">= :sonoma"
 
   app "Botgma.app"
   binary "#{appdir}/Botgma.app/Contents/MacOS/botgma"
