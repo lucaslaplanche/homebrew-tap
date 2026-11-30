@@ -1,6 +1,6 @@
 cask "botgma" do
-  version "0.4.0"
-  sha256 "1c528df510c862b618acc3063d51056909df7b89960b58eaa5b85f2ee94dcb18"
+  version "0.4.1"
+  sha256 "00e18f065cc2a137626d697fdaa13f350f43236e482a47d3f47166fad70358fc"
 
   url "https://github.com/lucaslaplanche/homebrew-tap/releases/download/botgma-v#{version}/Botgma_#{version}_aarch64.dmg"
   name "Botgma"
@@ -9,7 +9,7 @@ cask "botgma" do
 
   auto_updates true
   depends_on arch: :arm64
-  depends_on macos: ">= :sonoma"
+  depends_on macos: :sonoma
 
   app "Botgma.app"
   binary "#{appdir}/Botgma.app/Contents/MacOS/botgma"
