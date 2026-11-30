@@ -1,11 +1,11 @@
 {
-  "notes": "### Added\n\n- The **Brief** view: the maquette's documents (`brief/*.md`), edited in the app. `brief.md`\n  says what you want to build, `plan.md` is the agent's plan, the design then the build, with\n  the status of each component and screen; every new maquette starts with both. Agents read\n  and write them with `brief` action=files / write, and the Botgma skills start from them.\n- **New mockup** and delete (to Botgma's trash) in the Mockups dialog; a new mockup opens on\n  its Brief.\n\n### Changed\n\n- The Components view shows one group at a time: **Shared** (the components for every media),\n  then Mobile, Tablet, Desktop.\n- The Botgma skills are shorter and start from the brief documents.\n\n### Removed\n\n- **Inspect** and its `I` shortcut.\n- **All** in the Screens and Components views (side-by-side media; every component at once).\n  For agents, `show` page=all now suggests the first device page with screens, and `show`\n  page=brief the Brief view.\n\n### Fixed\n\n- `Tab` on the canvas no longer cycles through the layers forever: past the last one it leaves\n  the canvas, as `Esc` does.\n- A failure inside an import, export, copy or update shows an error instead of leaving the app\n  waiting; live updates keep running after one.\n- Cancelling the second save panel of a multi-file export still reports the files saved.\n- An update that cannot be installed (no write access to the app's folder) says how to update\n  instead of failing with \"Permission denied\"; Botgma says so if it cannot restart itself after\n  an update.\n- Files dropped on the window no longer pile up in the temporary folder.\n- An error of the File › Import panel is shown.",
+  "notes": "### Changed\n\n- Maintenance: internal changes only.",
   "platforms": {
     "darwin-aarch64": {
-      "signature": "dW50cnVzdGVkIGNvbW1lbnQ6IHNpZ25hdHVyZSBmcm9tIHRhdXJpIHNlY3JldCBrZXkKUlVRNklEeG5XaG1iV0VOR3VTb1BjWlZTeUROZXhoR0t3WEhFaHBsbWZHSW1nemNMTG5MMGVGbW01cVhJUjRaQjZ0aGpFSFpGNXNjcytnYi84Nnp0ajdleTc0ckl0OFlCc2cwPQp0cnVzdGVkIGNvbW1lbnQ6IHRpbWVzdGFtcDoxNzk2MDc0MjcwCWZpbGU6Qm90Z21hLmFwcC50YXIuZ3oKMldoRUdrd3pLWm43MG1tbktwb0QvSXRjR1U5ckIxaUtQNXpVWkpMZ0w4cEJPYnUzYXZmYnF5bUNqV05QbkV4WFRQd2UwQWE1b0xnQ0pMSFFXWUVhQVE9PQo=",
-      "url": "https://github.com/lucaslaplanche/homebrew-tap/releases/download/botgma-v0.5.0/Botgma_darwin-aarch64.app.tar.gz"
+      "signature": "dW50cnVzdGVkIGNvbW1lbnQ6IHNpZ25hdHVyZSBmcm9tIHRhdXJpIHNlY3JldCBrZXkKUlVRNklEeG5XaG1iV0RoWWx1VC9jSTFxUzBRNEM3bDBGUUNKaFloUVVnRnh4eXAwaGhwRllQODREODFXVVM0K2t3aVl1NzB3MHRRbGZyOXpNRnQrQ0pKc0M3d3VUVEFZYmdRPQp0cnVzdGVkIGNvbW1lbnQ6IHRpbWVzdGFtcDoxNzk2MDc5Mjc5CWZpbGU6Qm90Z21hLmFwcC50YXIuZ3oKOVhvUmY5L2E2Nk8rcHVOaWkxZ091SS9CQnZIOHF1MHFDdmhhWTJxcngxcm1MaU1iMkMwZHYyTjRMNkJreE9hdzFCeHhvTmI0TVNmTVFaeU9NRzJwREE9PQo=",
+      "url": "https://github.com/lucaslaplanche/homebrew-tap/releases/download/botgma-v0.5.1/Botgma_darwin-aarch64.app.tar.gz"
     }
   },
-  "pub_date": "2026-11-30T21:47:52Z",
-  "version": "0.5.0"
+  "pub_date": "2026-11-30T22:56:23Z",
+  "version": "0.5.1"
 }
