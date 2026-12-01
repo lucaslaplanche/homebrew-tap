@@ -1,6 +1,6 @@
 cask "botgma" do
-  version "0.5.1"
-  sha256 "b50dd9efcacc85a7a64c7f32360815275e0821c29e2833eef34d084f88e341a0"
+  version "0.6.0"
+  sha256 "0c24259da60152c647780f2cce69788ca32e52e2ba815896fbaed799a667df68"
 
   url "https://github.com/lucaslaplanche/homebrew-tap/releases/download/botgma-v#{version}/Botgma_#{version}_aarch64.dmg"
   name "Botgma"
