@@ -1,6 +1,6 @@
 cask "botgma" do
-  version "0.11.0"
-  sha256 "2aa47de45a77671e788ff28bab78ec3a090a3a17c7f27b0a3747ac1957f41043"
+  version "0.12.0"
+  sha256 "ed77870a818b723eee07d7034f65020851d6117c6fae6d45107b04ef311347bb"
 
   url "https://github.com/lucaslaplanche/homebrew-tap/releases/download/botgma-v#{version}/Botgma_#{version}_aarch64.dmg"
   name "Botgma"
@@ -14,7 +14,7 @@ cask "botgma" do
   app "Botgma.app"
   binary "#{appdir}/Botgma.app/Contents/MacOS/botgma"
 
-  # Signed ad hoc (no Apple Developer account): without this, Gatekeeper blocks the app.
+  # Not notarized (no Apple Developer account): without this, Gatekeeper blocks the app.
   postflight_steps do
     run "/usr/bin/xattr", args: ["-dr", "com.apple.quarantine", "{{appdir}}/Botgma.app"]
   end
