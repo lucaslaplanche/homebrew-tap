@@ -1,11 +1,11 @@
 {
-  "notes": "### Changed\n\n- **Library**: Design system, Icons and Components are one view, one canvas (the design system\n  and the icons on the left, the components on the right with their Mobile, Tablet and Desktop\n  sections titled), so the bar has three views: Moodboard, Library, Screens. Every maquette\n  shows it, older ones included, with nothing to convert.\n\n### Removed\n\n- The bar that showed the Components page one group at a time (Shared, Mobile, Tablet,\n  Desktop): the Library shows them all.",
+  "notes": "### Changed\n\n- **Skills**: the `botgma` skill is for projects with a `botgma/` folder or when you name\n  Botgma, so a connected server no longer takes over every mockup request; it also names more\n  default styles to avoid, and the design-system examples say their values only show the syntax.\n- **Skills**: `botgma-figma` is for importing a Figma design into Botgma, not for every Figma\n  link or file you mention.",
   "platforms": {
     "darwin-aarch64": {
-      "signature": "dW50cnVzdGVkIGNvbW1lbnQ6IHNpZ25hdHVyZSBmcm9tIHRhdXJpIHNlY3JldCBrZXkKUlVRNklEeG5XaG1iV0h1MnZ3eVBZU04raVVtbDJVYXpEYkRYYWhlRWtkOE0yY2VSWWV4aWNKRk42Qkh1R0tqSUNqMnRYTVlJQ3p3VTJYcmZoeTRGOUdUKzdLeFhxbFhGOUFjPQp0cnVzdGVkIGNvbW1lbnQ6IHRpbWVzdGFtcDoxNzk2MTk4OTI3CWZpbGU6Qm90Z21hLmFwcC50YXIuZ3oKL3ordmdJblNKUnZpTkl2a211bzNJWXZpZC9oQ3JPY0hHZURJR010aTZZb1JUYzlPRzNvTTlsUC9XQUU2OUpSRVhZUG5HQVpsREh5N09BR21GcVVvQ3c9PQo=",
-      "url": "https://github.com/lucaslaplanche/homebrew-tap/releases/download/botgma-v0.10.0/Botgma_darwin-aarch64.app.tar.gz"
+      "signature": "dW50cnVzdGVkIGNvbW1lbnQ6IHNpZ25hdHVyZSBmcm9tIHRhdXJpIHNlY3JldCBrZXkKUlVRNklEeG5XaG1iV0lqaTllQ3E4ZCs2NUw5bjNJNXdzbncvaFc0NnVFYjU3SndzakdSNVdLanM5TzlQczNNUXNGWm0vZzBvVHVkYkR5N2o0Tm94LzNKRFRxZ1ZNNWhHOGd3PQp0cnVzdGVkIGNvbW1lbnQ6IHRpbWVzdGFtcDoxNzk2MjAzNDU4CWZpbGU6Qm90Z21hLmFwcC50YXIuZ3oKem9kWm96bjBhOGNqZzlVbjY1VlVxRklNRG9NMGVRU0QvOEVyOGRkQmJNSGpRZC9BWXdadm1XNUxZNXpybE16MklOUDlPLzhJY0dWU1MzbVlUVUR2QkE9PQo=",
+      "url": "https://github.com/lucaslaplanche/homebrew-tap/releases/download/botgma-v0.10.1/Botgma_darwin-aarch64.app.tar.gz"
     }
   },
-  "pub_date": "2026-12-02T08:08:48Z",
-  "version": "0.10.0"
+  "pub_date": "2026-12-02T09:24:20Z",
+  "version": "0.10.1"
 }
