@@ -1,11 +1,11 @@
 {
-  "notes": "### Changed\n\n- **Skills**: the `botgma` skill is for projects with a `botgma/` folder or when you name\n  Botgma, so a connected server no longer takes over every mockup request; it also names more\n  default styles to avoid, and the design-system examples say their values only show the syntax.\n- **Skills**: `botgma-figma` is for importing a Figma design into Botgma, not for every Figma\n  link or file you mention.",
+  "notes": "### Added\n\n- **Plan** (`P`): **What's left** lists the rows of `plan.md` not done yet (in progress, then\n  to review, then to do), the first five, then how many more.\n\n### Changed\n\n- The selection is a plain outline, without the corner squares that made a layer look\n  resizable.\n\n### Removed\n\n- The right-click menu on the canvas (Copy ID, Copy name, Add annotation…): annotate with\n  **Annotate** (`N`).",
   "platforms": {
     "darwin-aarch64": {
-      "signature": "dW50cnVzdGVkIGNvbW1lbnQ6IHNpZ25hdHVyZSBmcm9tIHRhdXJpIHNlY3JldCBrZXkKUlVRNklEeG5XaG1iV0lqaTllQ3E4ZCs2NUw5bjNJNXdzbncvaFc0NnVFYjU3SndzakdSNVdLanM5TzlQczNNUXNGWm0vZzBvVHVkYkR5N2o0Tm94LzNKRFRxZ1ZNNWhHOGd3PQp0cnVzdGVkIGNvbW1lbnQ6IHRpbWVzdGFtcDoxNzk2MjAzNDU4CWZpbGU6Qm90Z21hLmFwcC50YXIuZ3oKem9kWm96bjBhOGNqZzlVbjY1VlVxRklNRG9NMGVRU0QvOEVyOGRkQmJNSGpRZC9BWXdadm1XNUxZNXpybE16MklOUDlPLzhJY0dWU1MzbVlUVUR2QkE9PQo=",
-      "url": "https://github.com/lucaslaplanche/homebrew-tap/releases/download/botgma-v0.10.1/Botgma_darwin-aarch64.app.tar.gz"
+      "signature": "dW50cnVzdGVkIGNvbW1lbnQ6IHNpZ25hdHVyZSBmcm9tIHRhdXJpIHNlY3JldCBrZXkKUlVRNklEeG5XaG1iV0p2UWJBaHo0UFRKN3QrZkc2MU8rb2d4d1k3TzBaOE1EOFA5MVEzQ1V0MEZ2VE9OMVNwb0t5azY0VWp3ZDcxZ3d0bDZhL1ZiSEl4WG1HZHBZL0w2NFFzPQp0cnVzdGVkIGNvbW1lbnQ6IHRpbWVzdGFtcDoxNzk2MjE4NTIyCWZpbGU6Qm90Z21hLmFwcC50YXIuZ3oKRDY5eHNRL05EZUdVSnZmRndaMWNid1lLMEhVUXladTlkOU1WNTVDWTEwM1FTb0hDdG10MVlXUnVxQk1CYjJvQTIxajVzNkFZUGJuNXJTd1BNWTM1Q1E9PQo=",
+      "url": "https://github.com/lucaslaplanche/homebrew-tap/releases/download/botgma-v0.11.0/Botgma_darwin-aarch64.app.tar.gz"
     }
   },
-  "pub_date": "2026-12-02T09:24:20Z",
-  "version": "0.10.1"
+  "pub_date": "2026-12-02T13:35:24Z",
+  "version": "0.11.0"
 }
