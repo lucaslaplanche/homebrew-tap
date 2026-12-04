@@ -1,11 +1,11 @@
 {
-  "notes": "### Added\n\n- In the versions menu, under each alternative: **Set default** makes it the default version,\n  and **Delete** moves it to Botgma's trash (after a confirmation).\n- A **Background** choice in the logo's menu (macOS): Opaque, Translucent or Transparent. The\n  last two show the desktop through the canvas, blurred.\n\n### Changed\n\n- The Moodboard lays its cards on one row; the Library puts the Design system, the Icons and\n  the Components side by side, the Design system in one column.\n- Component sets have no purple dashed border and the canvas no dots under screens, frames and\n  sets: a thin dashed edge marks each one.\n- In the Annotations panel, the replies and the Note on the whole mockup button take the\n  panel's full width.\n- The versions menu is wider and lists each version by its tag (green on the current one) and\n  age, its description on hover; **Describe** is a button under each version.\n\n### Fixed\n\n- The Annotations panel lists the notes again, with its Send to bar for agent apps.",
+  "notes": "### Added\n\n- Notes, replies and version descriptions show their Markdown rendered (bold, italic, code,\n  links, bullet lists), and the fields you type them in render it as you type.\n\n### Changed\n\n- The activity button at the bottom left names the mockup the agent works on, even the one\n  open, with the tag of the version it edits, and says what it does down to the screen or the note: \"Claude Code · editing Expenses\n  in Mobile\", \"fixing note 2 on Expenses\", \"writing project.md\".\n- Agents show as Botgma's robot followed by their name, in the activity button and in the\n  notes, instead of their brand logos.\n- A focused button, field or menu shows it by its border, in the text color, instead of a blue\n  ring.\n\n### Fixed\n\n- The \"New or existing folder…\" card in Mockups keeps its plus icon and its label on one\n  line at any window width.",
   "platforms": {
     "darwin-aarch64": {
-      "signature": "dW50cnVzdGVkIGNvbW1lbnQ6IHNpZ25hdHVyZSBmcm9tIHRhdXJpIHNlY3JldCBrZXkKUlVRNklEeG5XaG1iV0NMQytZc0o2VWw0eHpFR1p5SWhVc056dEN6Q01Kc0tHa0tucVpVQk5vdWJsZ3l4b2N1MFR3SzFkTiszUHJWY2xsb1cwSCtpeWpxUWlMekNEQklNb2dnPQp0cnVzdGVkIGNvbW1lbnQ6IHRpbWVzdGFtcDoxNzk2MzA0NzcwCWZpbGU6Qm90Z21hLmFwcC50YXIuZ3oKQVJlRy9Id2tmaUN1YXdva2hiNmpPU05XdTVmbERxdVVuS2V0bS9VM0l0WldOUXFnZHZMd0xXVlhkNlFRUHR0SU9mbWZvRDlTVEIveXpPdWYyUWFnQnc9PQo=",
-      "url": "https://github.com/lucaslaplanche/homebrew-tap/releases/download/botgma-v0.14.0/Botgma_darwin-aarch64.app.tar.gz"
+      "signature": "dW50cnVzdGVkIGNvbW1lbnQ6IHNpZ25hdHVyZSBmcm9tIHRhdXJpIHNlY3JldCBrZXkKUlVRNklEeG5XaG1iV05hVVFUR0FnVkYvVVBlc3picE5hejBmRGxTcTFsVERuWnd0ODlGMk9aMWh2OWxqekZmNnVIRzRCK0RRcFhBZ0J4WEpEeHRpUEZ5bUx6Wmt3OEwwZ3dBPQp0cnVzdGVkIGNvbW1lbnQ6IHRpbWVzdGFtcDoxNzk2MzcxOTYyCWZpbGU6Qm90Z21hLmFwcC50YXIuZ3oKQjE5M0hjTklKK3JJYTlXMGtzcGNPaUZObERqSVFmZzFkM0pRbGZLRmh6QzZiRnFOVVcvWnRRVWV6MmdqSHIwUkM1UmxJcUpWeVBURUJIWmRkb0l5Q2c9PQo=",
+      "url": "https://github.com/lucaslaplanche/homebrew-tap/releases/download/botgma-v0.15.0/Botgma_darwin-aarch64.app.tar.gz"
     }
   },
-  "pub_date": "2026-12-03T13:32:51Z",
-  "version": "0.14.0"
+  "pub_date": "2026-12-04T08:12:45Z",
+  "version": "0.15.0"
 }
