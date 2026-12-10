@@ -1,11 +1,11 @@
 {
-  "notes": "### Added\n\n- Your reply to a note, or its edit, goes to the note's T3 Code thread as its next message: the\n  thread it was sent to, or the one the agent wrote or answered it from. The note says *Sent to\n  its T3 Code thread*; when T3 Code does not take it, the reply stays saved and the agent still\n  reads it through MCP. An agent's note written from T3 Code has **Thread** to open it.\n- In annotate mode, a screen's title notes the whole screen: the pointer on it outlines the\n  screen with its name.\n\n### Changed\n\n- Sections have no title on the device pages any more: it sat over the screens above. ⌘K\n  search still finds them.\n- The canvas moves within the screens and half their size more on each side: zoomed out as far\n  as it goes, that whole zone fits beside the bars and an open Annotations or Export panel, and\n  zoomed in, the view stops at its edges.\n- A version's description is one short sentence of at most 12 words, so it reads whole on\n  hover and in the toast: a longer one keeps its first 12 words, never cut inside one, with\n  its Markdown styles closed, existing ones included, and agents are asked to rewrite theirs.",
+  "notes": "### Fixed\n\n- Screens that reach past the width of their section can be scrolled to and fit with `0`, and\n  a render of the page shows them: the canvas no longer stops at the section's edge.",
   "platforms": {
     "darwin-aarch64": {
-      "signature": "dW50cnVzdGVkIGNvbW1lbnQ6IHNpZ25hdHVyZSBmcm9tIHRhdXJpIHNlY3JldCBrZXkKUlVRNklEeG5XaG1iV0VleDYrNWdKTGg4dWhGblFydmFnVFNqZ2lROW85TFVSalg1NEJ4ZmtId1ZJcnFRZVZqaGluSVRZVW96OVhDaGpteTJlQk9ueGRaeHhZajMyc3FQcEE0PQp0cnVzdGVkIGNvbW1lbnQ6IHRpbWVzdGFtcDoxNzk2OTIyMDU2CWZpbGU6Qm90Z21hLmFwcC50YXIuZ3oKSE81ZElQN1gyY3FZQUs3dkIvQ1piQ05sbVZKR0RoVXdOOXFWRGR5aURaYU9PR0tBR0llcmpyU2dtM1RKM2ZIalBmem4rWWJENGdMVVc4Y0wzSHFYQmc9PQo=",
-      "url": "https://github.com/lucaslaplanche/homebrew-tap/releases/download/botgma-v0.21.0/Botgma_darwin-aarch64.app.tar.gz"
+      "signature": "dW50cnVzdGVkIGNvbW1lbnQ6IHNpZ25hdHVyZSBmcm9tIHRhdXJpIHNlY3JldCBrZXkKUlVRNklEeG5XaG1iV0xqMkhVS0kvYlFYWW1MY0lFRm5mdkx3WEN5bFZtcUxBZzJaclhYQVhGc0tWeDZuRVhHaG00WW9QQjhXTytkb2o3SUlGS1pCZEh6cnZlNmY0eWhkK1FRPQp0cnVzdGVkIGNvbW1lbnQ6IHRpbWVzdGFtcDoxNzk2OTI5NTc2CWZpbGU6Qm90Z21hLmFwcC50YXIuZ3oKck9qc2dSN05qNERjUEJ2b0Y2a0FWQzNTZzZNNStSSWRWTjJiN01iSXp2YkZnRXRsNy9aS2VLSWd4UllLam9Dd0x2ekhEcGU3ZXFhUVZMeFdwM1BHQWc9PQo=",
+      "url": "https://github.com/lucaslaplanche/homebrew-tap/releases/download/botgma-v0.21.1/Botgma_darwin-aarch64.app.tar.gz"
     }
   },
-  "pub_date": "2026-12-10T17:26:38Z",
-  "version": "0.21.0"
+  "pub_date": "2026-12-10T19:06:41Z",
+  "version": "0.21.1"
 }
